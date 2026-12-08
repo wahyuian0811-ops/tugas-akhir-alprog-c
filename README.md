@@ -81,6 +81,4 @@ tugas-akhir-alprog-c/
 │   ├── pengujian.md
 │   ├── catatan-proses.md
 │   └── penggunaan-ai.md
-└── data/
-    └── contoh-data.txt
 ```
