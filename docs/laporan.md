@@ -43,6 +43,16 @@ Program menerapkan dua algoritma utama:
 
 Selain itu, program menggunakan validasi input untuk menangani pilihan menu yang tidak tersedia, data kosong, ID duplikat, dan kapasitas array yang penuh.
 
+#### 2.4 Pembagian Fungsi Program
+Program dibagi menjadi beberapa fungsi untuk memisahkan poses pengolahan data agar lebih terstruktur
+
+| Fungsi | Kegunaan |
+| tampilkanData() | Menampilkan seluruh data peralatan |
+| cariData() | Melakukan pencarian peralatan |
+| urutkanData() | Mengurutkan data berdasarkan nama |
+| rekapitulasi() | Menghitung jumlah peralatan berdasarkan kondisi dan ketersediaan |
+| main() | Menampilkan menu dan mengatur alur program |
+
 ### 3. Hasil dan Pembahasan
 
 #### 3.1 Implementasi Program
