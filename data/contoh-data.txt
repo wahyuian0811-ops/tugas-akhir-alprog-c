@@ -1,0 +1,10 @@
+
+ID | Nama Peralatan | Kategori | Kondisi | Lokasi | Ketersediaan
+A001 | Multimeter | Alat Ukur | Baik | Lemari A | Tersedia
+A002 | Osiloskop | Alat Ukur | Baik | Lemari B | Tersedia
+A003 | Power Supply | Catu Daya | Bermasalah | Meja 1 | Tidak tersedia
+A004 | Function Generator | Alat Ukur | Baik | Meja 2 | Sedang digunakan
+A005 | Solder | Alat Kerja | Rusak | Lemari C | Tidak tersedia
+A006 | Breadboard | Komponen Praktik | Baik | Lemari A | Tersedia
+A007 | Tang Potong | Alat Kerja | Baik | Lemari C | Tersedia
+A008 | Voltmeter | Alat Ukur | Bermasalah | Lemari B | Tidak tersedia
