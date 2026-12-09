@@ -139,6 +139,13 @@ MULAI
 
 SELESAI
 
+### 6.2 Flowchart Program
+
+Berikut merupakan flowchart yang menggambarkan alur kerja
+Sistem Informasi Kondisi dan Lokasi Peralatan Laboratorium MKB.
+
+![Flowchart Program](flowchart.png)
+
 ## 7. Validasi dan Penanganan Kesalahan
 
 Program menerapkan beberapa validasi untuk memastikan proses berjalan dengan benar.
