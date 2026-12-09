@@ -1,40 +1,35 @@
 # Catatan Proses Pengerjaan
 
-## 1. Catatan Tahap Usulan Masalah
+## 1. Tahap Usulan Masalah
 
-**Kegiatan:**
-Menentukan permasalahan yang ditemukan di Laboratorium MKB, khususnya mengenai informasi kondisi, lokasi, dan ketersediaan peralatan.
+**Tanggal:** 30 November 2026
 
-**Kendala:**
-Menentukan ruang lingkup permasalahan agar program tidak terlalu luas dan tetap sesuai dengan kemampuan serta materi yang dipelajari.
+**Kegiatan:** Menentukan permasalahan yang ditemukan di Laboratorium MKB, khususnya mengenai informasi kondisi, lokasi, dan ketersediaan peralatan.
 
-**Hasil:**
-Menetapkan topik Sistem Informasi Kondisi dan Lokasi Peralatan Laboratorium MKB dengan solusi berupa program berbasis terminal menggunakan bahasa C.
+**Kendala:** Menentukan ruang lingkup permasalahan agar program tidak terlalu luas dan tetap sesuai dengan kemampuan serta materi yang dipelajari.
 
-## 2. Catatan Tahap Perancangan dan Pengembangan
+**Hasil:** Menetapkan topik Sistem Informasi Kondisi dan Lokasi Peralatan Laboratorium MKB dengan solusi berupa program berbasis terminal menggunakan bahasa C.
 
-**Kegiatan:**
-Membuat rancangan struktur data menggunakan `struct`, array, serta merancang fungsi untuk menampilkan, menambahkan, mencari, mengurutkan, dan merekapitulasi data peralatan.
+## 2. Tahap Perancangan dan Pengembangan
 
-**Kendala:**
-Fitur pencarian awalnya masih membedakan huruf besar dan kecil sehingga kata kunci harus sesuai dengan penulisan data.
+**Tanggal:** 03 Desember 2026
 
-**Upaya Perbaikan:**
-Membuat fungsi `ubahKeHurufKecil()` menggunakan `tolower()` agar proses pencarian tidak membedakan huruf kapital dan huruf kecil.
+**Kegiatan:** Membuat rancangan struktur data menggunakan `struct`, array, serta merancang fungsi untuk menampilkan, menambahkan, mencari, mengurutkan, dan merekapitulasi data peralatan.
 
-**Hasil:**
-Program berhasil dikembangkan dengan fitur utama dan validasi input sesuai rancangan.
+**Kendala:** Fitur pencarian awalnya masih membedakan huruf besar dan kecil sehingga kata kunci harus sesuai dengan penulisan data.
 
-## 3. Catatan Tahap Pengujian dan Finalisasi
+**Upaya Perbaikan:** Membuat fungsi `ubahKeHurufKecil()` menggunakan `tolower()` agar proses pencarian tidak membedakan huruf kapital dan huruf kecil.
 
-**Kegiatan:**
-Melakukan pengujian terhadap delapan skenario yang mencakup penampilan data, pencarian, pengurutan, penambahan data, validasi ID duplikat, rekapitulasi, dan validasi pilihan menu.
+**Hasil:** Program berhasil dikembangkan dengan fitur utama dan validasi input sesuai rancangan.
 
-**Kendala:**
-Pada saat proses kompilasi ulang, sempat terjadi kendala ketika GCC tidak dapat membuat file `program.exe` karena akses file ditolak oleh sistem.
+## 3. Tahap Pengujian dan Finalisasi
 
-**Upaya Perbaikan:**
-Memastikan program sebelumnya sudah berhenti berjalan sebelum melakukan kompilasi ulang.
+**Tanggal:** 11 Desember 2026
 
-**Hasil:**
-Seluruh delapan skenario pengujian berhasil dijalankan sesuai dengan hasil yang diharapkan. Dokumentasi pengujian dan laporan akhir kemudian disiapkan sebagai bagian dari penyelesaian proyek.
+**Kegiatan:** Melakukan pengujian terhadap fitur penampilan data, pencarian, pengurutan, penambahan data, validasi ID duplikat, rekapitulasi, dan validasi pilihan menu.
+
+**Kendala:** Pada saat proses kompilasi ulang, sempat terjadi kendala ketika GCC tidak dapat membuat file `program.exe` karena akses file ditolak oleh sistem.
+
+**Upaya Perbaikan:** Memastikan program sebelumnya sudah berhenti berjalan sebelum melakukan kompilasi ulang.
+
+**Hasil:** Fitur utama program berhasil diuji sesuai hasil yang diharapkan. Dokumentasi pengujian dan laporan akhir kemudian disiapkan sebagai bagian dari penyelesaian proyek.

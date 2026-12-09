@@ -1,4 +1,5 @@
 # LAPORAN TUGAS AKHIR
+
 ## Sistem Informasi Kondisi dan Lokasi Peralatan Laboratorium MKB
 
 ### 1. Pendahuluan
@@ -13,7 +14,7 @@ Berdasarkan permasalahan tersebut, dibuat program Sistem Informasi Kondisi dan L
 
 #### 1.2 Tujuan
 
-Program ini bertujuan membantu mahasiswa memperoleh informasi mengenai peralatan laboratorium melalui fitur penampilan, pencarian, pengurutan, penambahan data, dan rekapitulasi kondisi serta ketersediaan peralatan.
+Program ini bertujuan membantu mahasiswa memperoleh informasi mengenai peralatan laboratorium melalui fitur penambahan, penampilan, pencarian, pengurutan, dan rekapitulasi kondisi serta ketersediaan peralatan.
 
 ### 2. Perancangan dan Implementasi
 
@@ -41,17 +42,24 @@ Program menerapkan dua algoritma utama:
 - **Linear Search:** digunakan untuk mencari data dengan memeriksa setiap elemen array hingga ditemukan data yang sesuai atau seluruh data selesai diperiksa.
 - **Bubble Sort:** digunakan untuk mengurutkan data berdasarkan nama peralatan secara alfabetis dengan membandingkan dan menukar posisi data yang bersebelahan.
 
-Selain itu, program menggunakan validasi input untuk menangani pilihan menu yang tidak tersedia, data kosong, ID duplikat, dan kapasitas array yang penuh.
+Selain itu, program menggunakan validasi input untuk menangani pilihan menu yang tidak tersedia, data kosong, ID duplikat, input yang tidak sesuai, dan kapasitas array yang penuh.
 
-#### 2.4 Pembagian Fungsi Program
-Program dibagi menjadi beberapa fungsi untuk memisahkan poses pengolahan data agar lebih terstruktur
+#### 2.4 Rancangan Data dan Pembagian Fungsi
+
+Data peralatan disimpan dalam struct `Peralatan` yang memiliki enam atribut: `id`, `nama`, `kategori`, `kondisi`, `lokasi`, dan `ketersediaan`. Array `data[MAX_DATA]` digunakan untuk menampung maksimal 20 data peralatan.
+
+Program dibagi menjadi beberapa fungsi dengan tanggung jawab sebagai berikut:
 
 | Fungsi | Kegunaan |
-| tampilkanData() | Menampilkan seluruh data peralatan |
-| cariData() | Melakukan pencarian peralatan |
-| urutkanData() | Mengurutkan data berdasarkan nama |
-| rekapitulasi() | Menghitung jumlah peralatan berdasarkan kondisi dan ketersediaan |
-| main() | Menampilkan menu dan mengatur alur program |
+|---|---|
+| `isiDataAwal()` | Memuat data awal peralatan |
+| `ubahKeHurufKecil()` | Mengubah string menjadi huruf kecil |
+| `tampilkanPeralatan()` | Menampilkan seluruh data peralatan |
+| `tambahPeralatan()` | Menambahkan data peralatan |
+| `cariPeralatan()` | Melakukan pencarian peralatan |
+| `urutkanPeralatan()` | Mengurutkan data berdasarkan nama |
+| `tampilkanRekap()` | Menghitung jumlah peralatan berdasarkan kondisi dan ketersediaan |
+| `main()` | Menampilkan menu dan mengatur alur program |
 
 ### 3. Hasil dan Pembahasan
 
@@ -86,12 +94,11 @@ Program juga belum menggunakan database, belum menyediakan fitur pengubahan dan 
 
 ### 5. Kesimpulan
 
-Program Sistem Informasi Kondisi dan Lokasi Peralatan Laboratorium MKB berhasil dibuat menggunakan bahasa C berbasis terminal. Program menyediakan fitur pengelolaan dan pencarian informasi peralatan, pengurutan data, serta rekapitulasi kondisi dan ketersediaan.
+Program Sistem Informasi Kondisi dan Lokasi Peralatan Laboratorium MKB berhasil dibuat menggunakan bahasa C berbasis terminal. Program menyediakan fitur penambahan dan penampilan informasi peralatan, pencarian, pengurutan data, serta rekapitulasi kondisi dan ketersediaan.
 
 Berdasarkan pengujian terhadap delapan skenario, fitur program telah berjalan sesuai dengan hasil yang diharapkan. Meskipun demikian, program masih memiliki keterbatasan pada penyimpanan data yang bersifat sementara dan belum adanya pembaruan informasi secara otomatis.
 
 ### Lampiran
 
-- Repository GitHub: [Masukkan tautan repository]
-- Video demonstrasi: [Masukkan tautan video]
-- Dokumentasi tangkapan layar pengujian (jika diperlukan)
+- Repository GitHub: https://github.com/wahyuian0811-ops/tugas-akhir-alprog-c
+- Video demonstrasi (YouTube): https://youtu.be/0RIi1TVzIqg?si=SOlJIY62OQ47NZ5W
